@@ -4,7 +4,11 @@ The simplest learned model: one RGB frame in, one collision-risk number out, fro
 
 ## Demo
 
-![Demo: this model's risk on three Nexar clips](media/demo.gif)
+<!-- inline-videos -->
+**Demo video** ([full-quality file](media/demo.mp4))
+
+https://github.com/user-attachments/assets/7ae0d140-0a39-4051-85f6-b4a1c849c46c
+
 
 [Demo video, mp4](media/demo.mp4). Left: a Nexar clip (10 s). Right: this model's saved risk over time, its warning level (yellow line, 0.073) and danger level (red line, 0.803), the annotator's alert time and the marked collision. Only saved model outputs are drawn (`demo_data/clips.json`); nothing is predicted when you render. Re-render with `python scripts/render_demo.py --out media/demo.mp4`.
 
